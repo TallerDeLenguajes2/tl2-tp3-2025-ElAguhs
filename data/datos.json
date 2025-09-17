@@ -1,0 +1,46 @@
+{
+    "cadeteria": { "nombre": "Rápidos S.A.", "telefono": "381-555-0000" },
+    "cadetes": [
+      { "id": 1, "nombre": "Ana", "direccion": "San Martín 123", "telefono": "381-111" },
+      { "id": 2, "nombre": "Bruno", "direccion": "Belgrano 456", "telefono": "381-222" }
+    ],
+    "pedidos": [
+      {
+        "nro": 100,
+        "obs": "2 empanadas",
+        "estado": "Pendiente",
+        "cadeteId": null,
+        "cliente": {
+          "nombre": "Luis",
+          "direccion": "Belgrano 500",
+          "telefono": "381-333",
+          "datosReferenciaDireccion": "Depto 3C"
+        }
+      },
+      {
+        "nro": 101,
+        "obs": "Pizza muzarella",
+        "estado": "Asignado",
+        "cadeteId": 1,
+        "cliente": {
+          "nombre": "María",
+          "direccion": "Mendoza 900",
+          "telefono": "381-444",
+          "datosReferenciaDireccion": "Casa verde"
+        }
+      },
+      {
+        "nro": 102,
+        "obs": "Sushi x12",
+        "estado": "Entregado",
+        "cadeteId": 2,
+        "cliente": {
+          "nombre": "Jorge",
+          "direccion": "Córdoba 1200",
+          "telefono": "381-555",
+          "datosReferenciaDireccion": "Portón negro"
+        }
+      }
+    ]
+  }
+  
